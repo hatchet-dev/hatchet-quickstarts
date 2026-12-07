@@ -1,10 +1,10 @@
 import asyncio
 
-from workflows.first_workflow import my_task
+from workflows.first_workflow import SimpleInput, my_task
 
 
 async def main() -> None:
-    result = await my_task.aio_run()
+    result = await my_task.aio_run(SimpleInput(message="Hello, world!"))
 
     print(
         "Finished running task, and got the meaning of life! The meaning of life is:",

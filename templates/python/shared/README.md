@@ -6,7 +6,7 @@ This is an example project demonstrating how to use Hatchet with Python. For det
 
 Before running this project, make sure you have the following:
 
-1. [Python v3.10 or higher](https://www.python.org/downloads/)
+1. [Python v3.11 or higher](https://www.python.org/downloads/)
 {{- if eq .PackageManager "poetry"}}
 2. [Poetry](https://python-poetry.org/docs/#installation) for dependency management
 {{- else if eq .PackageManager "uv"}}
