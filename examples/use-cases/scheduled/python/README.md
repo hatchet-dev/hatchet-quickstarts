@@ -9,7 +9,7 @@ setup instructions, see the [Hatchet Setup Guide](https://docs.hatchet.run/home/
 
 Before running this project, make sure you have the following:
 
-1. [Python v3.10 or higher](https://www.python.org/downloads/)
+1. [Python v3.11 or higher](https://www.python.org/downloads/)
 2. [Poetry](https://python-poetry.org/docs/#installation) for dependency management
 
 ## Setup
